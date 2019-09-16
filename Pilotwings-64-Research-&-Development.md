@@ -5,29 +5,51 @@ Some are guesses based on the character grouping and logic.
 
 | Magic | Description | Notes |
 | --- | --- | --- |
+|BIRD| = Bridman||
+|CB|Cannon Ball||
+|HG|Hang Glider||
+|HM|Hopper M?||
+|GC|Gyro Copter||
+|RP|Rocket Pack||
+|SD|Sky Diver||
 |UV|UltraVision| Engine Codename|
-|BALS|Balloons||
+||||
+|APTS|Audio Switch Points||
+|BALS|Balloons / Balls||
+|BNUS|Bonus||
+|BTGT|Ball Target|Missions where you push a ball into destination cylinder with the RP|
+|CNTG|Cannon Target||
+|COMM|Command/Common||
+|HPAD|Hover Pad|Rocket Pack hovering landing pads|
+|HOPD|Hopper Destination||
 |JPTX|Japan TeXt|String character lookup table?|
 |LPAD|Landing Pad||
 |LSTP|Landing Strip||
-|PPOS|Path Pose Line|
+|PDAT|Path Data||
+|PHDR|Path Header||
+|PHTS|Photos|Objects to photograph while in missions with Hang Glider|
+|PPOS|Path Pose Line|?|
 |QUAT|Quaternion||
 |RNGS|Rings||
-|SPTH|*SOMETHING* Path| S Path?|
+|SPTH|*SOMETHING* Path|S Path?|
 |STRG|String||
+|THER|Thermals|Hang Glider lift points|
 |TPAD|Takeoff Pad||
 |TOYS|Toys||
+|UPWL|PilotWings Level|4 levels appear in FS? :thinking:|
 |UPWT|PilotWings Task| Mission setup, ring/balloon X/Y/Z coordinates, etc|
 |UVAN|Animation||
 |UVBT|Blit||
 |UVCT|Contour||
+|UVFT|Font Texture|Template? Near STRG marker|
 |UVEN|Environment||
-|UVLV|UltraVision Level||
+|UVLV|UltraVision Level|vs UPWL?|
 |UVMD|Model||
 |UVSQ|UltraVision Sequence|Guess|
 |UVSY|UltraVison System|Guess|
 |UVTR|Terra||
 |UVTX|Texture||
+|WOBJ|Window Objects||
 
 # Memory Addresses (ROM/RAM)
 This is for things like X/Z/Y coordinates of objects/vehicles/etc and other things I've found to be of interest while dumping memory in the PJ64 debugger. Some of these mem locations can be modified in-game ("Live) but some must be modified during or right after DMA ROM read.
