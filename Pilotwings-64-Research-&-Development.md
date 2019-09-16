@@ -5,7 +5,7 @@ Some are guesses based on the character grouping and logic.
 
 | Magic | Description | Notes |
 | --- | --- | --- |
-|BIRD| = Bridman||
+|BIRD|Birdman||
 |CB|Cannon Ball||
 |HG|Hang Glider||
 |HM|Hopper M?||
