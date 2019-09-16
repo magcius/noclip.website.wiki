@@ -83,3 +83,62 @@ Feel free to correct my findings and update/add/remove things as needed. - roto
 |8037A600|data|COMM Gyro Level 1|Temp marker|
 |8037AA21|data|Number of Rings?|Gyro 1st Level|
 |8037AA22|data|Number of Balloons (objectives/goals?)|JetPack Level 1| set to "2" to add another mini-map marker
+
+# Demo Flight Path Data
+The PDAT container at 0x384E64 has (among other yet unknown structures such as "RPKT") various X/Z/Y coordinates in the "PPOS" structure for the first demo flight of the game when left idle at the Title Screen. The demo is of the first GyroCopter level where you are shown how to fly through rings and then loop around the airport.
+
+If we take the PPOS data and convert the it to floats, we can graph the demo flight path as such:
+![](https://i.imgur.com/m3egqO8.png)
+
+The example code to do this (made by roto) is terrible and I apologize for it but it works:
+```#!/usr/bin/env python
+import struct
+import numpy as np
+
+# 3D stuff
+from mpl_toolkits.mplot3d import axes3d
+import matplotlib.pyplot as plt
+from matplotlib import style
+
+pos_x = bytearray.fromhex(first[0:8])
+print(round(struct.unpack('>f', pos_x)[0],6))
+pos_z = bytearray.fromhex(first[8:16])
+print(round(struct.unpack('>f', pos_z)[0],6))
+pos_y = bytearray.fromhex(first[16:24])
+print(round(struct.unpack('>f', pos_y)[0],6))
+
+x_list = []
+z_list = []
+y_list = []
+
+with open("ppos2_clean", "r") as f:
+    data = f.read().splitlines()
+
+    for line in data:
+        #print line
+        pos_x = bytearray.fromhex(line[0:8])
+        pos_z = bytearray.fromhex(line[8:16])
+        pos_y = bytearray.fromhex(line[16:24])
+
+        x_list.append(round(struct.unpack('>f', pos_x)[0],6))
+        z_list.append(round(struct.unpack('>f', pos_z)[0],6))
+        y_list.append(round(struct.unpack('>f', pos_y)[0],6))
+
+        print "%s %s %s" % (round(struct.unpack('>f', pos_x)[0],6),
+                            round(struct.unpack('>f', pos_z)[0],6),
+                            round(struct.unpack('>f', pos_y)[0],6))
+
+fig = plt.figure()
+ax1 = fig.add_subplot(111, projection='3d')
+x = np.array(x_list)
+z = np.array(z_list)
+y = np.array(y_list)
+
+ax1.plot(x,z,y)
+ax1.set_xlabel('x axis')
+ax1.set_ylabel('z axis')
+ax1.set_zlabel('y axis')
+
+plt.show()
+```
+To feed this code with the data points ("ppos2_clean") I just ripped the PPOS data from the WP64 FS dump python script made by **queueRAM**
