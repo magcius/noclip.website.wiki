@@ -35,19 +35,19 @@ Some are guesses based on the character grouping and logic.
 |STRG|String||
 |THER|Thermals|Hang Glider lift points|
 |TPAD|Takeoff Pad||
-|TOYS|Toys||
+|TOYS|Toys|Seems to refer to animated models|
 |UPWL|PilotWings Level|4 levels appear in FS? :thinking:|
 |UPWT|PilotWings Task| Mission setup, ring/balloon X/Y/Z coordinates, etc|
 |UVAN|Animation||
 |UVBT|Blit||
-|UVCT|Contour||
+|UVCT|Contour|Main terrain geometry|
 |UVFT|Font Texture|Template? Near STRG marker|
-|UVEN|Environment||
-|UVLV|UltraVision Level|vs UPWL?|
+|UVEN|Environment|maybe skybox?|
+|UVLV|UltraVision Level|lists other UVTR,UVMD,UVTX to loadvs UPWL?|
 |UVMD|Model||
 |UVSQ|UltraVision Sequence|Guess|
 |UVSY|UltraVison System|Guess|
-|UVTR|Terra||
+|UVTR|Terra|Grid of UVCT contours|
 |UVTX|Texture||
 |WOBJ|Window Objects||
 
