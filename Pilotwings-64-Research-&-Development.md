@@ -35,7 +35,7 @@ Some are guesses based on the character grouping and logic.
 |STRG|String||
 |THER|Thermals|Hang Glider lift points|
 |TPAD|Takeoff Pad||
-|TOYS|Toys|Seems to refer to animated models|
+|TOYS|Toys|Seems to refer to animated models (like ferris wheel)|
 |UPWL|PilotWings Level|4 levels appear in FS? :thinking:|
 |UPWT|PilotWings Task| Mission setup, ring/balloon X/Y/Z coordinates, etc|
 |UVAN|Animation||
