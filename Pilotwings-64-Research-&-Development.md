@@ -8,18 +8,20 @@ Some are guesses based on the character grouping and logic.
 |BIRD|Birdman||
 |CB|Cannon Ball||
 |HG|Hang Glider||
-|HM|Hopper M?||
+|HM|Jumble Hopper||
 |GC|Gyro Copter||
 |RP|Rocket Pack||
 |SD|Sky Diver||
 |UV|UltraVision| Engine Codename|
 ||||
+|ADAT|ASCII (?) Data|See: https://github.com/queueRAM/pilotwings_64/pull/3|
 |APTS|Audio Switch Points||
 |BALS|Balloons / Balls||
 |BNUS|Bonus||
 |BTGT|Ball Target|Missions where you push a ball into destination cylinder with the RP|
 |CNTG|Cannon Target||
 |COMM|Command/Common||
+|DATA|Text Data|Strings throughout the game, see: https://github.com/queueRAM/pilotwings_64/pull/3|
 |HPAD|Hover Pad|Rocket Pack hovering landing pads|
 |HOPD|Hopper Destination||
 |JPTX|Japan TeXt|String character lookup table?|
