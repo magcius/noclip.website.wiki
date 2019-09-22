@@ -17,7 +17,7 @@ Some are guesses based on the character grouping and logic.
 |ADAT|ASCII (?) Data|See: https://github.com/queueRAM/pilotwings_64/pull/3|
 |APTS|Audio Switch Points||
 |BALS|Balloons / Balls||
-|BNUS|Bonus||
+|BNUS|Bonus|Secret Birdman stars in the levels|
 |BTGT|Ball Target|Missions where you push a ball into destination cylinder with the RP|
 |CNTG|Cannon Target||
 |COMM|Command/Common||
@@ -38,8 +38,8 @@ Some are guesses based on the character grouping and logic.
 |THER|Thermals|Hang Glider lift points|
 |TPAD|Takeoff Pad||
 |TOYS|Toys|Seems to refer to animated models (like ferris wheel)|
-|UPWL|PilotWings Level|4 levels appear in FS? :thinking:|
-|UPWT|PilotWings Task| Mission setup, ring/balloon X/Y/Z coordinates, etc|
+|UPWL|PilotWings Level|Pre-mission "stage setup", 4 levels: Holiday Island, Ever-Frost Island, Crescent Island, Little States|
+|UPWT|PilotWings Task| Missions: target/ring/balloon X/Y/Z coordinates, landing pad/strip locations, etc|
 |UVAN|Animation||
 |UVBT|Blit||
 |UVCT|Contour|Main terrain geometry|
@@ -51,7 +51,7 @@ Some are guesses based on the character grouping and logic.
 |UVSY|UltraVison System|Guess|
 |UVTR|Terra|Grid of UVCT contours|
 |UVTX|Texture||
-|WOBJ|Window Objects||
+|WOBJ|Wind Objects||
 
 # Memory Addresses (ROM/RAM)
 This is for things like X/Z/Y coordinates of objects/vehicles/etc and other things I've found to be of interest while dumping memory in the PJ64 debugger. Some of these mem locations can be modified in-game ("Live) but some must be modified during or right after DMA ROM read.
