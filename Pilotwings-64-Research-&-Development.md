@@ -100,6 +100,7 @@ function names starting uv are taken directly from debug text
 |22f7e8|computeLineEndpoints(uint16* entrance, *exit, float xmin, xmax, ymax, ymin, intercept, slope, inverseSlope, bool handedness, float widthScale, heightScale)|stores the endpoints of a line through the given rectangle, using a coordinate that increases ccw around the rectangle, increasing widthScale or heightScale across each side|
 |23031c|uvTxtDraw(int texID)|appends the texture's display list, including additional commands for scrolling|
 |221398|uvGfxStateDraw(uint32 state)|prepares rsp geo mode and rdp other mode for drawing a set of triangles. the lower bytes of state are the texture ID, if any, while the upper bytes get translated into the mode flags|
+|206058|double uvClkGetSec(int index)|returns the elapsed seconds since a start time indicated by index|
 
 # Demo Flight Path Data
 The PDAT container at 0x384E64 has (among other yet unknown structures such as "RPKT") various X/Z/Y coordinates in the "PPOS" sets for the first demo flight of the game when left idle at the Title Screen. The demo is of the first Gyro Copter level where you are shown how to fly through rings and then loop around the airport.
