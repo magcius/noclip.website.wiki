@@ -37,6 +37,7 @@ Some are guesses based on the character grouping and logic.
 |STRG|String||
 |THER|Thermals|Hang Glider lift points|
 |TPAD|Takeoff Pad||
+|TPTS|Terra Switch Points||
 |TOYS|Toys|Seems to refer to animated models (like ferris wheel)|
 |UPWL|PilotWings Level|Pre-mission "stage setup", 4 levels: Holiday Island, Ever-Frost Island, Crescent Island, Little States|
 |UPWT|PilotWings Task| Missions: target/ring/balloon X/Y/Z coordinates, landing pad/strip locations, etc|
