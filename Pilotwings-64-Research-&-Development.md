@@ -87,6 +87,16 @@ Feel free to correct my findings and update/add/remove things as needed. - roto
 |8037AA21|data|Number of Rings?|Gyro 1st Level|
 |8037AA22|data|Number of Balloons (objectives/goals?)|JetPack Level 1| set to "2" to add another mini-map marker
 
+# Function names/signatures
+
+function names starting uv are taken directly from debug text
+
+|RAM address|Name/Signature|Notes|
+|--|--|--|
+|216f70|uvDobjModel(int index, int modelID)|loads a dynamic object|
+|30b868|loadLevelDobjs|load several Dobjs depending on level ID (1,3,5,a)|
+|229270|axisRotation(transform* mat, float angle, uint8 axis)|rotates mat (excluding the translation part), axis is 78,79,7a corresponding to x,y,z|
+
 # Demo Flight Path Data
 The PDAT container at 0x384E64 has (among other yet unknown structures such as "RPKT") various X/Z/Y coordinates in the "PPOS" sets for the first demo flight of the game when left idle at the Title Screen. The demo is of the first Gyro Copter level where you are shown how to fly through rings and then loop around the airport.
 
