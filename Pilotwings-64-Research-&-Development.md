@@ -96,6 +96,9 @@ function names starting uv are taken directly from debug text
 |216f70|uvDobjModel(int index, int modelID)|loads a dynamic object|
 |30b868|loadLevelDobjs|load several Dobjs depending on level ID (1,3,5,a)|
 |229270|axisRotation(transform* mat, float angle, uint8 axis)|rotates mat (excluding the translation part), axis is 78,79,7a corresponding to x,y,z|
+|205814|uvSortAdd(int category, float dist, modelPlacement* obj)|Appends the given S/Dobj (based on category) to the appropriate list for rendering|
+|22f7e8|computeLineEndpoints(uint16* entrance, *exit, float xmin, xmax, ymax, ymin, intercept, slope, inverseSlope, bool handedness, float widthScale, heightScale)|stores the endpoints of a line through the given rectangle, using a coordinate that increases ccw around the rectangle, increasing widthScale or heightScale across each side|
+
 
 # Demo Flight Path Data
 The PDAT container at 0x384E64 has (among other yet unknown structures such as "RPKT") various X/Z/Y coordinates in the "PPOS" sets for the first demo flight of the game when left idle at the Title Screen. The demo is of the first Gyro Copter level where you are shown how to fly through rings and then loop around the airport.
