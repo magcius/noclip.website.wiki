@@ -101,6 +101,7 @@ function names starting uv are taken directly from debug text
 |22cef8|modelPlacement* uvSobj(uint32 sobjID)|retrieves the sobj struct for a given ID. ID format is `(terraID << 24) \| (contourID << 12) \| placementID`|
 |22cfc4|uvSobjPosm(uint32 sobjID, int part, transform* mat)| sets the transform for the given part of the sobj to mat (storing in fixed-point format)|
 |22f7e8|computeLineEndpoints(uint16* entrance, *exit, float xmin, xmax, ymax, ymin, intercept, slope, inverseSlope, bool handedness, float widthScale, heightScale)|stores the endpoints of a line through the given rectangle, using a coordinate that increases ccw around the rectangle, increasing widthScale or heightScale across each side|
+|2315ec|float rand()|random number generator, seemingly uniform on [0,1), but haven't analyzed it too much|
 |30b868|loadLevelDobjs|load several Dobjs depending on level ID (1,3,5,a)|
 |23031c|uvTxtDraw(int texID)|appends the texture's display list, including additional commands for scrolling|
 |347e9c|animateToy(toy* toy)|animates the given toy. The toy structure has an Sobj ID (see above) at 0x04 and a toy type byte (0-4) at 0x08| 
