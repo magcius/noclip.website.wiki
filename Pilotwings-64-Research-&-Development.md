@@ -33,26 +33,26 @@ Some are guesses based on the character grouping and logic.
 |PPOS|Path Pose Line|?|
 |QUAT|Quaternion||
 |RNGS|Rings||
-|SPTH|*SOMETHING* Path|S Path?|
+|SPTH|*SOMETHING* Path|Interpreted as 3 (x,y,z) or 6 (x,y,z, heading, pitch, roll) Hermite splines with different tangent logic|
 |STRG|String||
 |THER|Thermals|Hang Glider lift points|
 |TPAD|Takeoff Pad||
-|TPTS|Terra Switch Points||
+|TPTS|Terra Switch Points| for warping the player and switching terras on/off (for caves)|
 |TOYS|Toys|Seems to refer to animated models (like ferris wheel)|
-|UPWL|PilotWings Level|Pre-mission "stage setup", 4 levels: Holiday Island, Ever-Frost Island, Crescent Island, Little States|
+|UPWL|PilotWings Level|Pre-mission "stage setup", 4 levels: Holiday Island, Ever-Frost Island, Crescent Island, Little States, has info about sounds, level transitions, and some special models|
 |UPWT|PilotWings Task| Missions: target/ring/balloon X/Y/Z coordinates, landing pad/strip locations, etc|
 |UVAN|Animation||
 |UVBT|Blit||
 |UVCT|Contour|Main terrain geometry|
 |UVFT|Font Texture|Template? Near STRG marker|
 |UVEN|Environment|maybe skybox?|
-|UVLV|UltraVision Level|lists other UVTR,UVMD,UVTX to loadvs UPWL?|
+|UVLV|UltraVision Level|lists other UVTR,UVMD,UVTX to load|
 |UVMD|Model||
 |UVSQ|UltraVision Sequence|Guess|
 |UVSY|UltraVison System|Guess|
 |UVTR|Terra|Grid of UVCT contours|
 |UVTX|Texture||
-|WOBJ|Wind Objects||
+|WOBJ|Wind Objects|Wind socks and wind turbines, which rotate based on the wind|
 
 # Memory Addresses (ROM/RAM)
 This is for things like X/Z/Y coordinates of objects/vehicles/etc and other things I've found to be of interest while dumping memory in the PJ64 debugger. Some of these mem locations can be modified in-game ("Live) but some must be modified during or right after DMA ROM read.
