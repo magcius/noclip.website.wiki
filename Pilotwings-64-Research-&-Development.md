@@ -64,6 +64,8 @@ Feel free to correct my findings and update/add/remove things as needed. - roto
 | Memory Address|Data Type|Name|Description/Notes|
 |---|---|---|---|
 |80126C64|data|UVTR First hit|After DMA ROM read|
+|80263780|data|Dynamic objects|array of dobjs, stride is 0x40, first short is the model ID, followed by indices into the dobj matrix array|
+|80265080|data|Dobj matrices|array of floating point 4x4 joint matrices (so stride 0x40) used by dobjs|
 |80265294|float|Ball Width|JetPack Level 1|
 |802652A8|float|Ball Height|JetPack Level 1|
 |802652B0|float|Ball / Model X Live|Change position of "current target" live, after ROM read|
