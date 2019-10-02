@@ -158,3 +158,38 @@ ax1.set_zlabel('y axis')
 plt.show()
 ```
 To feed this code with the data points ("ppos2_clean") I just ripped the PPOS data from the PW64 FS dump python script made by **queueRAM** [(Found Here)](https://github.com/queueRAM/pilotwings_64/blob/master/pw64_filesys_dump.py)
+
+# UPWT (COMM) Data
+
+The COMM chunk in UPWT is typically 0x430 bytes in size.
+This table contains the Mission/Test setups.
+These were enumerated by pfedak/roto via MIPS function RE (pfedak), manual bit-fuzzing and UPWT comparisons  (roto).
+
+Some of the mission details (such as Target designations) were verified by debug_print output after modifying data with unexpected inputs.
+
+Debug output sample (Setting BALS to 0xFF): **balls : too many balls defined in level [%d]**
+
+The offsets in this table are from the start of the COMM data chunk (after COMM Marker+Length).
+
+| Offset| Attribute Name | Known Types/Options | Notes |
+| --- | --- | --- | --- |
+|0x0|Test Class|'00': 'Beginner', '01': 'Class A', '02': 'Class B', '03': 'Pilot Class'||
+|0x1|Vehicle|'00': 'Hang Glider', '01': 'Rocket Pack', '02': 'Gyro Copter', '03': 'Cannon', '06': 'Birdman'||
+|0x2|Test Number|00 = Test 1, 01 = Test 2, etc||
+|0x3|Level|'00': 'Holiday Island', '01': 'Crescent Island', '02': 'Little States', '03': 'Ever-Frost Island'||
+|0x8|Weather / Time of Day|'00': 'Sunny', '01': 'Sunny Part 2', '02': 'Cloudy', '03': 'Snowing?', '04': 'Evening', '05': 'Starry Night'||
+|0x41D|Hang Glider Thermals|||
+|0x41E|Local Winds|||
+|0x41F|Takeoff Pads/Strips|||
+|0x420|Landing Pads|||
+|0x421|Landing Strips|||
+|0x422|Rings|||
+|0x423|Balloons|||
+|0x424|Rocket Targets|||
+|0x425|Floating Pads|||
+|0x426|Ball Targets||Cylindrical areas to push a ball into.|
+|0x427|Photo Targets||Objects to photograph in Hang Glider tests.|
+|0x428|"Falcos Domains"||Not sure yet what this is.|
+|0x429|Unknown|||
+|0x42A|Canon Targets|||
+|0x42B|Jumble Hopper Goals|||
