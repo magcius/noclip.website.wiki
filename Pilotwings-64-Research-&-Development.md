@@ -189,7 +189,7 @@ The offsets in this table are from the start of the COMM data chunk (after COMM 
 |0x425|Floating Pads|||
 |0x426|Ball Targets||Cylindrical areas to push a ball into.|
 |0x427|Photo Targets||Objects to photograph in Hang Glider tests.|
-|0x428|"Falcos Domains"||Not sure yet what this is.|
+|0x428|"Falcos Domains"||B_GC_3/P_GC_3: Meca Hawk boss. Probably coordinates for him to run to.|
 |0x429|Unknown|||
 |0x42A|Canon Targets|||
 |0x42B|Jumble Hopper Goals|||
