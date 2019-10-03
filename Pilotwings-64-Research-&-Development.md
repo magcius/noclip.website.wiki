@@ -64,6 +64,7 @@ Feel free to correct my findings and update/add/remove things as needed. - roto
 | Memory Address|Data Type|Name|Description/Notes|
 |---|---|---|---|
 |80126C64|data|UVTR First hit|After DMA ROM read|
+|8018fad8|data|snow data|pointer to itself, then snow coords (?), then snow pixel indices|
 |80263780|data|Dynamic objects|array of dobjs, stride is 0x40, first short is the model ID, followed by indices into the dobj matrix array|
 |80265080|data|Dobj matrices|array of floating point 4x4 joint matrices (so stride 0x40) used by dobjs|
 |80265294|float|Ball Width|JetPack Level 1|
@@ -85,6 +86,7 @@ Feel free to correct my findings and update/add/remove things as needed. - roto
 |8036DAB4|float|Ring Y Live||
 |8036DC0C|data|Ring rotation speed|Change to 41|
 |8036DC18|data|Ring Rotation (Flip)|Change to 78|
+|80373ef0|data|pointer to snow data||
 |8037A600|data|COMM Gyro Level 1|Temp marker|
 |8037AA21|data|Number of Rings?|Gyro 1st Level|
 |8037AA22|data|Number of Balloons (objectives/goals?)|JetPack Level 1| set to "2" to add another mini-map marker
@@ -106,6 +108,10 @@ function names starting uv are taken directly from debug text
 |2315ec|float rand()|random number generator, seemingly uniform on [0,1), but haven't analyzed it too much|
 |30b868|loadLevelDobjs|load several Dobjs depending on level ID (1,3,5,a)|
 |23031c|uvTxtDraw(int texID)|appends the texture's display list, including additional commands for scrolling|
+|33fe40|randomSnow|calls RNG a few times, maybe for new snowflakes|
+|33ff30|drawSnow|draws snow pixels into frame buffer|
+|33ffb4|computeSnow|computes snow pixel positions|
+|
 |347e9c|animateToy(toy* toy)|animates the given toy. The toy structure has an Sobj ID (see above) at 0x04 and a toy type byte (0-4) at 0x08| 
 
 # Demo Flight Path Data
