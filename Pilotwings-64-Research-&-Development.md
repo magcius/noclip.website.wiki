@@ -111,7 +111,6 @@ function names starting uv are taken directly from debug text
 |33fe40|randomSnow|calls RNG a few times, maybe for new snowflakes|
 |33ff30|drawSnow|draws snow pixels into frame buffer|
 |33ffb4|computeSnow|computes snow pixel positions|
-|
 |347e9c|animateToy(toy* toy)|animates the given toy. The toy structure has an Sobj ID (see above) at 0x04 and a toy type byte (0-4) at 0x08| 
 
 # Demo Flight Path Data
