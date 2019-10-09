@@ -166,6 +166,8 @@ To feed this code with the data points ("ppos2_clean") I just ripped the PPOS da
 
 # UPWT (COMM) Data
 
+You can find a tool to help parse the UPWT blocks here: https://github.com/roto-n64/pw64/blob/master/pw64_upwt_parser.py
+
 The COMM chunk in UPWT is typically 0x430 bytes in size.
 This table contains the Mission/Test setups.
 These were enumerated by pfedak/roto via MIPS function RE (pfedak), manual bit-fuzzing and UPWT comparisons  (roto).
