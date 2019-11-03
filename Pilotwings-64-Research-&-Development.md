@@ -35,6 +35,7 @@ Some are guesses based on the character grouping and logic.
 |RNGS|Rings||
 |SPTH|*SOMETHING* Path|Interpreted as 3 (x,y,z) or 6 (x,y,z, heading, pitch, roll) Hermite splines with different tangent logic. Possibly related to SkyDiver missions and player placement in task.|
 |STRG|String||
+|TABL|FS Table|File lookup table/map in the ROM and housing FORM sizes for each chunk. MIO0 compressed.|
 |THER|Thermals|Hang Glider lift points|
 |TPAD|Takeoff Pad||
 |TPTS|Terra Switch Points| for warping the player and switching terras on/off (for caves)|
@@ -49,6 +50,7 @@ Some are guesses based on the character grouping and logic.
 |UVLV|UltraVision Level|lists other UVTR,UVMD,UVTX to load|
 |UVMD|Model||
 |UVSQ|UltraVision Sequence|Guess|
+|UVSX|UltraVision Sound ArXive|Standard N64 .CTL/.TBL audio data(wavetables and ADPCM compressed audio)|
 |UVSY|UltraVison System|Guess|
 |UVTR|Terra|Grid of UVCT contours|
 |UVTX|Texture||
