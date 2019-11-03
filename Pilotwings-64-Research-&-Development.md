@@ -33,7 +33,7 @@ Some are guesses based on the character grouping and logic.
 |PPOS|Path Pose Line|?|
 |QUAT|Quaternion||
 |RNGS|Rings||
-|SPTH|*SOMETHING* Path|Interpreted as 3 (x,y,z) or 6 (x,y,z, heading, pitch, roll) Hermite splines with different tangent logic|
+|SPTH|*SOMETHING* Path|Interpreted as 3 (x,y,z) or 6 (x,y,z, heading, pitch, roll) Hermite splines with different tangent logic. Possibly related to SkyDiver missions and player placement in task.|
 |STRG|String||
 |THER|Thermals|Hang Glider lift points|
 |TPAD|Takeoff Pad||
