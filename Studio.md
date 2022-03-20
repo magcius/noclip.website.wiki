@@ -32,7 +32,7 @@ To start creating an animation, move the camera to the desired starting position
 
 ![image](https://user-images.githubusercontent.com/1205330/159104581-b24d64a4-4242-4d49-bf24-6f1783edf6c3.png)
 
-Continue moving the camera, and press `Enter` at each desired position and orientation. A keyframe will be placed on the timeline each time, placed at the position of the playhead. The playhead will automatically advance 3 seconds after the keyframe is added, expanding the timeline as necessary if the end is reached. As keyframes are placed, a preview line shows the current path taken by the animation.
+Continue moving the camera, and press `Enter` at each desired position and orientation. A keyframe will be placed on the timeline each time, placed at the position of the playhead. The playhead will automatically advance on the timeline by 3 seconds after the keyframe is added, expanding the timeline as necessary if the end is reached. As keyframes are placed, a preview line shows the current path taken by the animation.
 
 ![image](https://user-images.githubusercontent.com/1205330/159104905-7dcaa342-1432-4ba5-b932-afd5db4a2268.png)
 
@@ -161,7 +161,7 @@ The editor will not allow switching to a timeline mode that results in a loss of
 
 - All tracks that would be flattened by the operation have the same number of keyframes.
 - All keyframes on tracks to be flattened must be vertically-aligned; that is, every keyframe on a track to be flattened must have a corresponding keyframe on the other tracks it will be merged with, placed at the *exact* same time on the timeline.
-  - For example, when changing from Full to Pos/LookAt/Bank, a keyframe on the Position X track must have corresponding keyfrakmes on the Position Y and Position Z tracks, at the exact same point on the timeline, since those three tracks are merged in the desired mode.
+  - For example, when changing from Full to Pos/LookAt/Bank, a keyframe on the Position X track must have corresponding keyframes on the Position Y and Position Z tracks, at the exact same point on the timeline, since those three tracks are merged in the desired mode.
 - All aligned keyframes to be flattened must use the same interpolation In/Out methods and have the exact same Ease In/Ease Out Amounts.
 
 If consolidating the timeline is desired, the Snapping option is exceedingly useful for this, as some keyframes may visually appear to be aligned but are in actuality, off by a pixel or two. Use the `J`/`K` keyframe-stepping hotkeys to verify that each set of keyframes is vertically-aligned, and drag any misaligned keyframes in a group onto the playhead.
@@ -184,7 +184,7 @@ Once all of the above conditions are met, it should be possible to consolidate t
 |`Ctrl`+`Scroll wheel`|Zoom in/out on timeline|
 |`Ctrl`|(When dragging value inputs) Reduce rate of change to 1/10th. For making small value adjustments.|
 |`Shift`|(When dragging value inputs) Increase rate of change to 10x. For making large value adjustments.|
-|`Shift`|(When moving the playhead or keyframes) Enable snapping. (See [Snapping](#snapping), above.|
+|`Shift`|(When moving the playhead or keyframes) Enable snapping. (See [Snapping](#snapping), above.)|
 
 ## UI Guide
 |UI|Description|
