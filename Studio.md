@@ -11,8 +11,8 @@ If you already have a good handle on basic operations and just want a rundown of
   - [Re-Placing Keyframes](#re-placing-keyframes)
   - [Sharing Your Animation](#sharing-your-animation)
 - [Advanced Use Cases](#advanced-use-cases)
-  - [Changing Timeline Modes](#changing-timeline-modes)
   - [Bank Rotation](#bank-rotation)
+  - [Changing Timeline Modes](#changing-timeline-modes)
   - [Orbits](#orbits)
   - [Consolidating Timeline](#consolidating-timeline)
 - [Quick Reference](#quick-reference)
@@ -106,9 +106,7 @@ Another option is to use screen-recording software such as [OBS Studio](https://
 
 The interpolation of bank rotation values is currently not quite as intuitive as with other values. Although the camera can be rotated about the Z-axis with the `U`/`O` keys, when capturing a keyframe, it often isn't possible to make a clear interpretation of the rotation that was made by the user. For example, starting from a bank rotation of 0, and holding down the `U` key until the camera has rotated 340 degrees clockwise will register as a 20-degree *counter-clockwise* rotation, since this is the "shortest path" to achieve the same outcome.
 
-Thus, in order to guarantee the desired rotation degree and direction, each bank rotation keyframe value should differ from the previous value by no more than 179 degrees.
-
-Alternative bank rotation interpolation strategies (and clearer representation of the interpolation) may come in a future update.
+Thus, in order to guarantee the desired rotation degree and direction, each bank rotation keyframe value should differ from the previous value by no more than 179 degrees. Alternatively, you can manually set the desired rotation by selecting a keyframe and changing the bank rotation value.
 
 ## Changing Timeline Modes
 
